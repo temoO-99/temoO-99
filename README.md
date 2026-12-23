@@ -1,12 +1,12 @@
-<img src="./assets/hero.svg" width="100%" alt="Hatem Mohamed, Full Stack .NET and Angular developer in Cairo, Egypt. ERPNext, Frappe and AI integrations.">
+<img src="./assets/hero.svg" width="100%" alt="Hatem Mohamed, full-stack .NET software engineer in Cairo, Egypt. ERPNext, Frappe and AI integrations.">
 
 <br>
 
-I build business software end to end: ASP.NET Core APIs, Angular front ends, and custom ERPNext apps that fit how a company actually works. Lately I'm connecting AI assistants to that same business data.
+I build business software end to end: ASP.NET Core APIs, web front ends, and custom ERPNext apps that fit how a company actually works. Lately I'm connecting AI assistants to that same business data.
 
 ![C#](https://img.shields.io/badge/C%23-1d1418?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-1d1418?style=for-the-badge&logo=dotnet&logoColor=ff4d43)
-![Angular](https://img.shields.io/badge/Angular-1d1418?style=for-the-badge&logo=angular&logoColor=ff4d43)
+![Vue.js](https://img.shields.io/badge/Vue.js-1d1418?style=for-the-badge&logo=vuedotjs&logoColor=ff4d43)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1d1418?style=for-the-badge&logo=typescript&logoColor=ff4d43)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-1d1418?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1d1418?style=for-the-badge&logo=postgresql&logoColor=ff4d43)
