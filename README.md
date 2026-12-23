@@ -1,49 +1,47 @@
-<img src="./assets/hero.svg" width="100%" alt="Hatem Mohamed, Full Stack .NET and Angular developer in Cairo, Egypt. ERPNext, Frappe and AI integrations.">
+<img src="./assets/banner.svg" width="100%" alt="Hatem Mohamed, Full Stack .NET and Angular developer in Cairo, Egypt. ERPNext, Frappe and AI integrations.">
 
-<br>
+<p align="center">
+  <a href="https://hatem-portfolio-jade.vercel.app"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/hatem-mohamed-4b5785175"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:hatemmohamed9009@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
+</p>
 
 I build business software end to end: ASP.NET Core APIs, Angular front ends, and custom ERPNext apps that fit how a company actually works. Lately I'm connecting AI assistants to that same business data.
 
-![C#](https://img.shields.io/badge/C%23-1d1418?style=for-the-badge)
-![.NET](https://img.shields.io/badge/.NET-1d1418?style=for-the-badge&logo=dotnet&logoColor=ff4d43)
-![Angular](https://img.shields.io/badge/Angular-1d1418?style=for-the-badge&logo=angular&logoColor=ff4d43)
-![TypeScript](https://img.shields.io/badge/TypeScript-1d1418?style=for-the-badge&logo=typescript&logoColor=ff4d43)
-![SQL Server](https://img.shields.io/badge/SQL_Server-1d1418?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1d1418?style=for-the-badge&logo=postgresql&logoColor=ff4d43)
-![Python](https://img.shields.io/badge/Python-1d1418?style=for-the-badge&logo=python&logoColor=ff4d43)
-![Frappe / ERPNext](https://img.shields.io/badge/Frappe_/_ERPNext-1d1418?style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-1d1418?style=for-the-badge&logo=nextdotjs&logoColor=ff4d43)
+<img src="./assets/stack.svg" width="100%" alt="Back end: C#, .NET, ASP.NET Core, EF Core, SQL Server, PostgreSQL, SignalR, RabbitMQ. Front end and ERP: Angular, TypeScript, Vue.js, Next.js, ERPNext, Frappe, Python, Git.">
 
-## Start here
+## What I'm building
 
-- 📦 **DropFlow** - dropshipping platform on .NET 10, split into Domain, Application, Infrastructure and API layers, with MediatR and EF Core
-- 🤖 **ERPNext AI Agent** - Arabic and English chat assistant for ERPNext data, read-only by design (in progress)
-- 🔐 **Permission Delegation** - Frappe app that lets a user manager control role permissions without full System Manager access
+<img src="./assets/dropflow.svg" width="100%" alt="DropFlow: dropshipping platform on .NET 10, built in separate API, Application, Domain and Infrastructure layers with MediatR and EF Core.">
 
-<sub>Source for these three isn't public yet.</sub>
+<img src="./assets/ai-agent.svg" width="100%" alt="ERPNext AI Agent: ask about ERPNext data in Arabic or English. It can read the data but never change it. In progress.">
+
+<img src="./assets/permissions.svg" width="100%" alt="Permission Delegation: a Frappe app that lets a users manager set role permissions without getting System Manager access.">
+
+<sub>The AI Agent is still in progress. Source for these three isn't public yet. The scenes above are illustrations, not screenshots.</sub>
 
 ## Live demos
 
-Concept sites, not client work.
+Concept sites I designed and built, not client work. Click one to open it.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://virello-omega.vercel.app/"><img src="./assets/virello.jpg" alt="Virello agency site home page"></a>
+      <a href="https://virello-omega.vercel.app/"><img src="./assets/virello.webp" width="100%" alt="Virello agency site, switching from English to Arabic"></a>
       <br><b>Virello</b><br>
       Digital agency site with instant English/Arabic switching and full RTL.<br>
       <a href="https://virello-omega.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/virello">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://relooksalon.vercel.app/"><img src="./assets/salon.jpg" alt="Hair salon landing page"></a>
-      <br><b>Salon landing page</b><br>
+      <a href="https://relooksalon.vercel.app/"><img src="./assets/salon.webp" width="100%" alt="Velmora Salon landing page, switching from English to Arabic"></a>
+      <br><b>Velmora Salon</b><br>
       Bilingual booking page with WhatsApp and call actions.<br>
       <a href="https://relooksalon.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/salon-relook-website">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://tokirestaurant.vercel.app/"><img src="./assets/restaurant.jpg" alt="Chinese restaurant landing page"></a>
-      <br><b>Restaurant landing page</b><br>
-      Dark, photo-led menu and reservation page.<br>
+      <a href="https://tokirestaurant.vercel.app/"><img src="./assets/restaurant.webp" width="100%" alt="Lantern and Ash restaurant page, moving from the home section to the menu"></a>
+      <br><b>Lantern &amp; Ash</b><br>
+      Dark, photo-led restaurant menu and reservation page.<br>
       <a href="https://tokirestaurant.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/yu-by-toki-website">Code</a>
     </td>
   </tr>
@@ -51,15 +49,8 @@ Concept sites, not client work.
 
 <sub>All three use Next.js, TypeScript, Tailwind CSS and Framer Motion.</sub>
 
-## What I'm doing
+## Where I've worked
 
-- **Building** the ERPNext AI Agent, one small milestone at a time
-- **Learning** Python for AI engineering through [ai-notes-assistant](https://github.com/temoO-99/ai-notes-assistant), a FastAPI project that's just getting started
-- **Running** ERPNext sites on shared Frappe benches
+<img src="./assets/career.svg" width="100%" alt="ERPNext developer at Techno Builders from January 2023 to May 2025. Full-stack developer at Qudra Tech from June 2025 to now.">
 
-## Connect
-
-Have a project or a role in mind? Send me a message.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ff4d43?style=for-the-badge)](https://www.linkedin.com/in/hatem-mohamed-4b5785175)
-[![Email](https://img.shields.io/badge/Email-ff4d43?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hatemmohamed9009@gmail.com)
+Have a project or a role in mind? [Send me an email](mailto:hatemmohamed9009@gmail.com).
