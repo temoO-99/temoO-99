@@ -29,28 +29,28 @@ Concept sites I designed and built, not client work. Click one to open it.
     <td width="50%" valign="top">
       <a href="https://landing-pages-one-bay.vercel.app/"><img src="./assets/landing-pages.webp" width="100%" alt="Landing pages moving past: Notaluna Cafe, Torqline, Oreva, Nuvar Coffee, NOORVA, Brillo Taller, Velvet Comet and Vaela"></a>
       <br><b>Landing pages</b><br>
-      Twelve designs for cafes, salons, restaurants and garages. Nine switch language.<br>
+      All fifteen designs, for cafes, salons, restaurants, garages and an agency.<br>
       <a href="https://landing-pages-one-bay.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/landing-pages">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://virello-omega.vercel.app/"><img src="./assets/virello.webp" width="100%" alt="Virello agency site, switching from English to Arabic"></a>
+      <a href="https://landing-pages-one-bay.vercel.app/virello/"><img src="./assets/virello.webp" width="100%" alt="Virello agency site, switching from English to Arabic"></a>
       <br><b>Virello</b><br>
       Digital agency site with instant English/Arabic switching and full RTL.<br>
-      <a href="https://virello-omega.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/virello">Code</a>
+      <a href="https://landing-pages-one-bay.vercel.app/virello/">Demo</a> · <a href="https://github.com/temoO-99/landing-pages/tree/main/sites/virello">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://relooksalon.vercel.app/"><img src="./assets/salon.webp" width="100%" alt="Velmora Salon landing page, switching from English to Arabic"></a>
+      <a href="https://landing-pages-one-bay.vercel.app/velmora-salon/"><img src="./assets/salon.webp" width="100%" alt="Velmora Salon landing page, switching from English to Arabic"></a>
       <br><b>Velmora Salon</b><br>
       Bilingual booking page with WhatsApp and call actions.<br>
-      <a href="https://relooksalon.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/salon-relook-website">Code</a>
+      <a href="https://landing-pages-one-bay.vercel.app/velmora-salon/">Demo</a> · <a href="https://github.com/temoO-99/landing-pages/tree/main/sites/velmora-salon">Code</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://tokirestaurant.vercel.app/"><img src="./assets/restaurant.webp" width="100%" alt="Lantern and Ash restaurant page, moving from the home section to the menu"></a>
+      <a href="https://landing-pages-one-bay.vercel.app/lantern-and-ash/"><img src="./assets/restaurant.webp" width="100%" alt="Lantern and Ash restaurant page, moving from the home section to the menu"></a>
       <br><b>Lantern &amp; Ash</b><br>
       Dark, photo-led restaurant menu and reservation page.<br>
-      <a href="https://tokirestaurant.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/yu-by-toki-website">Code</a>
+      <a href="https://landing-pages-one-bay.vercel.app/lantern-and-ash/">Demo</a> · <a href="https://github.com/temoO-99/landing-pages/tree/main/sites/lantern-and-ash">Code</a>
     </td>
   </tr>
 </table>
