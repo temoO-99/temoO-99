@@ -27,10 +27,10 @@ Concept sites I designed and built, not client work. Click one to open it.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/temoO-99/landing-pages"><img src="./assets/landing-pages.webp" width="100%" alt="Landing pages moving past: Notaluna Cafe, Torqline, Oreva, Nuvar Coffee, NOORVA, Brillo Taller, Velvet Comet and Vaela"></a>
+      <a href="https://landing-pages-one-bay.vercel.app/"><img src="./assets/landing-pages.webp" width="100%" alt="Landing pages moving past: Notaluna Cafe, Torqline, Oreva, Nuvar Coffee, NOORVA, Brillo Taller, Velvet Comet and Vaela"></a>
       <br><b>Landing pages</b><br>
       Twelve designs for cafes, salons, restaurants and garages. Nine switch language.<br>
-      <a href="https://github.com/temoO-99/landing-pages">Code and screenshots</a>
+      <a href="https://landing-pages-one-bay.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/landing-pages">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://virello-omega.vercel.app/"><img src="./assets/virello.webp" width="100%" alt="Virello agency site, switching from English to Arabic"></a>
