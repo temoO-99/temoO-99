@@ -20,34 +20,48 @@ I build business software end to end: ASP.NET Core APIs, Angular front ends, and
 
 <sub>The AI Agent is still in progress. Source for these three isn't public yet. The scenes above are illustrations, not screenshots.</sub>
 
-## Live demos
+## Pinned projects
 
 Concept sites I designed and built, not client work. Click one to open it.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://virello-omega.vercel.app/"><img src="./assets/virello.webp" width="100%" alt="Virello agency site, switching from English to Arabic"></a>
       <br><b>Virello</b><br>
       Digital agency site with instant English/Arabic switching and full RTL.<br>
       <a href="https://virello-omega.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/virello">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://relooksalon.vercel.app/"><img src="./assets/salon.webp" width="100%" alt="Velmora Salon landing page, switching from English to Arabic"></a>
       <br><b>Velmora Salon</b><br>
       Bilingual booking page with WhatsApp and call actions.<br>
       <a href="https://relooksalon.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/salon-relook-website">Code</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://tokirestaurant.vercel.app/"><img src="./assets/restaurant.webp" width="100%" alt="Lantern and Ash restaurant page, moving from the home section to the menu"></a>
       <br><b>Lantern &amp; Ash</b><br>
       Dark, photo-led restaurant menu and reservation page.<br>
       <a href="https://tokirestaurant.vercel.app/">Demo</a> · <a href="https://github.com/temoO-99/yu-by-toki-website">Code</a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/temoO-99/de-mercanti-old-montreal"><img src="./assets/cafe.webp" width="100%" alt="Café Ombrevale page scrolling through its sections"></a>
+      <br><b>Café Ombrevale</b><br>
+      Café landing page with GSAP scroll animation.<br>
+      <a href="https://github.com/temoO-99/de-mercanti-old-montreal">Code</a>
+    </td>
   </tr>
 </table>
 
-<sub>All three use Next.js, TypeScript, Tailwind CSS and Framer Motion.</sub>
+<sub>Built with Next.js, TypeScript and Tailwind CSS.</sub>
+
+## On GitHub
+
+<img src="./assets/contributions.svg" width="100%" alt="A year of public GitHub contributions drawn as a city, with a tower for each active day.">
+
+<img src="./assets/activity.svg" width="100%" alt="My most recently updated public repositories.">
 
 ## Where I've worked
 
